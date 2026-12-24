@@ -1,0 +1,17 @@
+/* exact desktop canvas + shared pieces */
+*{box-sizing:border-box}html{background:#090311;color-scheme:dark}body{margin:0;background:#090311;color:#fff;font-family:Poppins,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;font-kerning:normal}
+[hidden]{display:none!important}.mob{display:none}.desk{container-type:inline-size;overflow:hidden}
+.stage{position:relative;overflow:hidden}.stage>*,.mq *{position:absolute;margin:0}
+.t{white-space:pre-wrap;color:#fff;font-weight:400;text-decoration:none}.t i{position:static;font-style:normal}.M{font-family:"Montserrat Alternates",Poppins,sans-serif}.F{font-family:"Playfair Display",Georgia,serif}
+.i{display:block;max-width:none}.an{width:1px;height:1px}.tag{text-align:center;font-weight:500}
+.ln{overflow:visible}.ln path{fill:none;stroke:#c4c4c4}.ln circle{fill:#b3b3b3}.dash path{stroke-dasharray:5 5;opacity:.5}.dash circle{opacity:.5}.dash .dot{stroke-dasharray:2 6;stroke-width:2;opacity:1;stroke-linecap:round}
+.mq{overflow:hidden}.tr,.tr>div{inset:0}.tr{animation:mq 34s linear infinite;right:auto!important;width:100%}.sk2 .tr{animation-direction:reverse}.mq:hover .tr{animation-play-state:paused}@keyframes mq{to{transform:translateX(calc(var(--p)*-1))}}
+.btn.b{border:0;padding:0;cursor:pointer;transition:filter .25s}.btn.b:hover{filter:brightness(1.12)}.lb{pointer-events:none}
+.nv{transition:color .2s}.nv:hover{color:#f70a8d!important}.job{will-change:transform}.go{cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:6px}
+#liquid{left:0;top:0;width:100cqw;height:65.35cqw;pointer-events:none}
+.w{position:static!important;display:inline-block;overflow:clip;overflow-clip-margin:.12em;vertical-align:top}.w>span{position:static!important;display:inline-block;will-change:transform}
+#wipe{position:fixed;inset:0;z-index:50;display:grid;place-items:center;visibility:hidden;background:#f70a8d}#wipe b{font:400 clamp(48px,11vw,170px)/1.1 "Playfair Display",Georgia,serif;color:#fff}
+#toast{position:fixed;left:50%;bottom:28px;z-index:40;translate:-50% 30px;opacity:0;background:#fff;color:#14081c;font-weight:500;font-size:15px;padding:13px 22px;border-radius:12px;transition:.3s;pointer-events:none;text-align:center;max-width:calc(100vw - 32px)}#toast.on{opacity:1;translate:-50% 0}
+@media(max-width:1023px){.desk{display:none}.mob{display:block}}
+@media(prefers-reduced-motion:reduce){.tr{animation:none!important}}
